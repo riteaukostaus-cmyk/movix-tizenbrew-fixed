@@ -1,6 +1,6 @@
 {
   "name": "movix-tizenbrew-fixed-search",
-  "version": "6.9.3",
+  "version": "6.9.2",
   "description": "Movix wrapper for Samsung Tizen TVs via TizenBrew",
   "keywords": [
     "tizenbrew",
