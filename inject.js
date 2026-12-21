@@ -835,9 +835,9 @@ button, [role="button"] {
         if (inp) { moveCursorTo(inp); inp.focus(); return true; }
         const sl = document.querySelector("a[href*='search'], a[href*='recherche'], [role='link'][href*='search']");
         if (sl) { moveCursorTo(sl); sl.click(); return true; }
-        // Movix's current web build exposes the canonical route on movix.ninja.
-        // Use it when the navigation link is rendered only after React mounts.
-        location.href = "https://movix.ninja/search";
+        // Use the domain currently loaded by TizenBrew. This keeps the module
+        // independent from future Movix domain changes.
+        location.href = new URL("/search", location.origin).href;
         return true;
       }
 
@@ -872,7 +872,7 @@ button, [role="button"] {
   // TizenBrew réinjecte ce script dans chaque nouveau contexte, quel que soit le
   // domaine : Retour reste donc opérant sur la page publicitaire, et peut nous
   // ramener de force.
-  const HOME = "https://movix.ninja/";
+  const HOME = "https://movix.fun/";
   const BACK_FALLBACK_MS = 700;
 
   function onMovix() {
