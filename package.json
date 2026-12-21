@@ -1,6 +1,6 @@
 {
   "name": "movix-tizenbrew-fixed-search",
-  "version": "6.9.2",
+  "version": "6.9.3",
   "description": "Movix wrapper for Samsung Tizen TVs via TizenBrew",
   "keywords": [
     "tizenbrew",
@@ -15,7 +15,7 @@
   "license": "MIT",
   "packageType": "mods",
   "appName": "Movix",
-  "websiteURL": "https://movix.fun",
+  "websiteURL": "https://movix.ninja",
   "main": "inject.js",
   "keys": [
     "MediaPlayPause",

@@ -872,7 +872,7 @@ button, [role="button"] {
   // TizenBrew réinjecte ce script dans chaque nouveau contexte, quel que soit le
   // domaine : Retour reste donc opérant sur la page publicitaire, et peut nous
   // ramener de force.
-  const HOME = "https://movix.fun/";
+  const HOME = "https://movix.ninja/";
   const BACK_FALLBACK_MS = 700;
 
   function onMovix() {
